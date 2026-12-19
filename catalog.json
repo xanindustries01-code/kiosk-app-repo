@@ -1,0 +1,15 @@
+{
+  "repo": "xanindustries01-code.github.io/kiosk-app-repo",
+  "updated": "2026-12-19",
+  "apps": [
+    {
+      "id": "MineCraft",
+      "name": "Mojang Studios and Xan",
+      "version": "0.6.1",
+      "category": "Games",
+      "icon": "🕹️",
+      "description": "minecraft for kiosks.",
+      "url": "https://xanindustries01-code.github.io/MCPE-xan"
+    }
+  ]
+}
